@@ -474,7 +474,7 @@ General product discovery directories and startup resources.
 | 420 | [indiehackerstacks.com](https://indiehackerstacks.com) | 35 | nofollow | Free |
 | 421 | [madewithreactjs.com](https://madewithreactjs.com) | 35 | — | Free |
 | 422 | [productivity.directory](https://productivity.directory) | 35 | dofollow | Free |
-| 423 | [rankinpublic.xyz](https://rankinpublic.xyz) | 35 | nofollow | Free |
+| 423 | [rankinpublic.xyz](https://rankinpublic.xyz/agents) | 55 | dofollow (badge/social) / nofollow | Free |
 | 424 | [shipyardhq.dev](https://shipyardhq.dev) | 35 | dofollow | Free |
 | 425 | [similarsitesearch.com](https://similarsitesearch.com) | 35 | nofollow | Free |
 | 426 | [startupeurope.net](https://startupeurope.net) | 35 | dofollow | Free |
