@@ -1131,6 +1131,8 @@ Additional source entries. Not all are directories or accept submissions.
 | 1014 | [office.angi.com](https://office.angi.com) | 72 | nofollow | Free |
 | 1015 | [i.creativecommons.org](https://i.creativecommons.org) | — | — | Free |
 | 1016 | [mirrors.creativecommons.org](https://mirrors.creativecommons.org) | — | — | Free |
+| 1017 | [58q8](https://58q8.com/scenes) | — | — | Not specified |
+| 1018 | [Tool Index](https://toolindex.net) | 71 | dofollow | Free / $29.99+ |
 
 ## Download the dataset
 
